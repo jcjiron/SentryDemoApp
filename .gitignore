@@ -1,0 +1,114 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.log
+*.tmp
+*.temp
+*.swp
+*.bak
+*.orig
+*.rej
+*.vs/
+.vscode/settings.json
+.idea/
+
+# MAUI
+*.apk
+*.aab
+*.ipa
+*.app
+*.dSYM/
+*.xcarchive/
+*.xcworkspace/
+xcuserdata/
+*.mobileprovision
+*.p12
+*.pem
+*.cer
+*.key
+*.pfx
+*.keystore
+*.jks
+*.truststore
+*.plist
+*.entitlements
+*.storyboard
+*.xib
+*.nib
+*.xcassets/
+*.appiconset/
+*.launchimage/
+*.splashscreen/
+*.maui/
+*.mauiblazor/
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+.nuget/
+
+# Rider
+.idea/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.aps
+*.pch
+*.vspscc
+*_i.c
+*_p.c
+*.ncb
+*.suo
+*.tlb
+*.tlh
+*.tmp
+*.tmp_proj
+*.log
+*.vspscc
+*.vssscc
+.builds
+*.pidb
+*.log
+*.svclog
+*.scc
+
+# OS
+.DS_Store
+Thumbs.db
+*.stackdump
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rm/
+[Aa]rm64/
+build/
+BuildLog.htm
+
+# Test results
+TestResults/
+
+# Publish
+publish/
+*.publishsettings
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Project-specific
+SentryDemoApp.csproj.user
+SentryDemoApp.csproj.nuget.dgspec.json
+SentryDemoApp.csproj.nuget.g.props
+SentryDemoApp.csproj.nuget.g.targets
