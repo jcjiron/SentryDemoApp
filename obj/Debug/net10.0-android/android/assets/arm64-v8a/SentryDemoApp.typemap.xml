@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="SentryDemoApp" mvid="f190e72a659c4267a9ab8d88387adcc3">
+  <java-to-managed>
+    <entry java-name="crc645b4de91f2030545c/MainActivity" managed-name="SentryDemoApp.MainActivity, SentryDemoApp" managed-type-token-id="33554441" />
+    <entry java-name="crc645b4de91f2030545c/MainApplication" managed-name="SentryDemoApp.MainApplication, SentryDemoApp" managed-type-token-id="33554442" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc645b4de91f2030545c/MainActivity" managed-name="SentryDemoApp.MainActivity, SentryDemoApp" managed-type-token-id="33554441" />
+    <entry java-name="crc645b4de91f2030545c/MainApplication" managed-name="SentryDemoApp.MainApplication, SentryDemoApp" managed-type-token-id="33554442" />
+  </managed-to-java>
+</api>

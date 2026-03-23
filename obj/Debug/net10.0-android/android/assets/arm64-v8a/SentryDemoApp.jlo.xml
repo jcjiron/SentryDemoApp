@@ -1,0 +1,15 @@
+<api>
+  <jcw-types>
+    <type name="MainActivity" package="crc645b4de91f2030545c" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiAppCompatActivity" partial_assembly_qualified_name="SentryDemoApp.MainActivity, SentryDemoApp">
+      <constructors>
+        <constructor name="MainActivity" method="n_.ctor:()V:" jni_signature="()V" managed_parameters="" retval="void" is_dynamically_registered="True" />
+        <constructor name="MainActivity" method="n_.ctor:(I)V:" jni_signature="(I)V" managed_parameters="System.Int32, System.Private.CoreLib" params="int p0" retval="void" is_dynamically_registered="True" super_call="p0" activate_call="p0" />
+      </constructors>
+    </type>
+    <type name="MainApplication" package="crc645b4de91f2030545c" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiApplication" is_application="True" partial_assembly_qualified_name="SentryDemoApp.MainApplication, SentryDemoApp" application_constructor="MainApplication" />
+  </jcw-types>
+  <acw-types partial-assembly-name="SentryDemoApp" module-name="SentryDemoApp.dll">
+    <type assembly-qualified-name="SentryDemoApp.MainActivity, SentryDemoApp, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="sentrydemoapp.MainActivity" java-key="crc645b4de91f2030545c.MainActivity" managed-key="SentryDemoApp.MainActivity" partial-assembly-qualified-name="SentryDemoApp.MainActivity, SentryDemoApp" />
+    <type assembly-qualified-name="SentryDemoApp.MainApplication, SentryDemoApp, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="sentrydemoapp.MainApplication" java-key="crc645b4de91f2030545c.MainApplication" managed-key="SentryDemoApp.MainApplication" partial-assembly-qualified-name="SentryDemoApp.MainApplication, SentryDemoApp" />
+  </acw-types>
+</api>

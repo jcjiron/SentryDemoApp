@@ -1,0 +1,18 @@
+<api type="debug" assembly-name="Sentry" mvid="ff20b3cdf5304ba5b11909c34fde4a86">
+  <java-to-managed>
+    <entry java-name="crc64d6ffa46988e9e3ab/AndroidDiagnosticLogger" managed-name="Sentry.Android.AndroidDiagnosticLogger, Sentry" managed-type-token-id="33554635" />
+    <entry java-name="crc64d6ffa46988e9e3ab/DotnetReplayBreadcrumbConverter" managed-name="Sentry.Android.DotnetReplayBreadcrumbConverter, Sentry" managed-type-token-id="33554639" />
+    <entry java-name="crc64d42650af502c5fe4/BeforeBreadcrumbCallback" managed-name="Sentry.Android.Callbacks.BeforeBreadcrumbCallback, Sentry" managed-type-token-id="33554654" />
+    <entry java-name="crc64d42650af502c5fe4/BeforeSendCallback" managed-name="Sentry.Android.Callbacks.BeforeSendCallback, Sentry" managed-type-token-id="33554655" />
+    <entry java-name="crc64d42650af502c5fe4/OptionsConfigurationCallback" managed-name="Sentry.Android.Callbacks.OptionsConfigurationCallback, Sentry" managed-type-token-id="33554656" />
+    <entry java-name="crc64d42650af502c5fe4/TracesSamplerCallback" managed-name="Sentry.Android.Callbacks.TracesSamplerCallback, Sentry" managed-type-token-id="33554657" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc64d6ffa46988e9e3ab/AndroidDiagnosticLogger" managed-name="Sentry.Android.AndroidDiagnosticLogger, Sentry" managed-type-token-id="33554635" />
+    <entry java-name="crc64d6ffa46988e9e3ab/DotnetReplayBreadcrumbConverter" managed-name="Sentry.Android.DotnetReplayBreadcrumbConverter, Sentry" managed-type-token-id="33554639" />
+    <entry java-name="crc64d42650af502c5fe4/BeforeBreadcrumbCallback" managed-name="Sentry.Android.Callbacks.BeforeBreadcrumbCallback, Sentry" managed-type-token-id="33554654" />
+    <entry java-name="crc64d42650af502c5fe4/BeforeSendCallback" managed-name="Sentry.Android.Callbacks.BeforeSendCallback, Sentry" managed-type-token-id="33554655" />
+    <entry java-name="crc64d42650af502c5fe4/OptionsConfigurationCallback" managed-name="Sentry.Android.Callbacks.OptionsConfigurationCallback, Sentry" managed-type-token-id="33554656" />
+    <entry java-name="crc64d42650af502c5fe4/TracesSamplerCallback" managed-name="Sentry.Android.Callbacks.TracesSamplerCallback, Sentry" managed-type-token-id="33554657" />
+  </managed-to-java>
+</api>
